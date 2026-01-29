@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 0c3f5717e698c4b4d911bc9bf44b61f8
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - endScreenPrefab: {fileID: 3500447591726702221, guid: f1ce46afde347e8458ef98802d8de1cc, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

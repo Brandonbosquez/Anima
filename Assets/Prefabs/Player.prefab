@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &368458130236374325
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1466862101267973458}
+  - component: {fileID: 3507440705846915723}
+  - component: {fileID: 3637796830906430003}
+  - component: {fileID: 8757925125599557441}
+  m_Layer: 6
+  m_Name: Player
+  m_TagString: Player
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1466862101267973458
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 368458130236374325}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3507440705846915723
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 368458130236374325}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1893cf490e4c45048b4ef17a350df445, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  knightFormPrefab: {fileID: 6280877820416582757, guid: 7b90f673f154ff34592bfac1a00b04dc, type: 3}
+  squirrelFormPrefab: {fileID: 8042902211239279512, guid: c2f409490e2be6f439f818e87f71139b, type: 3}
+  frogFormPrefab: {fileID: 3070317278579845853, guid: bc511912002cab84aa085299af51c99a, type: 3}
+  vultureFormPrefab: {fileID: 4750142631913027727, guid: ff0fd13fa678e4d4488ab81925c09527, type: 3}
+  octopusFormPrefab: {fileID: 6738023876975218121, guid: e6c29ba16ce108c41b55d7a09fc74dbc, type: 3}
+  poofPrefab: {fileID: 7387182129425477308, guid: 2685af7dc5f3e52479b0955d7ee3313f, type: 3}
+  yOffset: 0.5
+  transitionAnimation: {fileID: 0}
+  canTransform: 1
+  formsUnlocked: 00
+--- !u!114 &3637796830906430003
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 368458130236374325}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f3cfa0d7b46b0d7468c55ee028ae4952, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  gemsCollectedText: {fileID: 0}
+  heartContainer: {fileID: 0}
+  fullHeartSprite: {fileID: 1471091843, guid: d630f9b22b29c0e4ca58194df238dec7, type: 3}
+  emptyHeartSprite: {fileID: 1383748531, guid: d630f9b22b29c0e4ca58194df238dec7, type: 3}
+  gemsCollected: 0
+  hasFire: 0
+--- !u!114 &8757925125599557441
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 368458130236374325}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2563c44b63f0ea14681788322a369959, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  maxHealth: 5
+  currentHealth: 5
+  uiHandler: {fileID: 3637796830906430003}
